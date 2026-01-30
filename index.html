@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Creative Marketing | Expertos en Tráfico de Casino</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --azul-oscuro: #0a2d4d;
+            --blanco: #ffffff;
+            --acento: #00d4ff;
+            --gris-fondo: #051626;
+        }
+
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body { 
+            font-family: 'Poppins', sans-serif; 
+            background-color: var(--gris-fondo); 
+            color: var(--blanco); 
+            line-height: 1.6; 
+            overflow-x: hidden;
+        }
+
+        /* Header */
+        header { padding: 20px 5%; display: flex; justify-content: space-between; align-items: center; background: rgba(10, 45, 77, 0.9); position: sticky; top: 0; z-index: 1000; transition: 0.3s; }
+        .logo { display: flex; align-items: center; gap: 10px; font-weight: 700; font-size: 1.2rem; }
+        .logo img { width: 50px; border-radius: 50%; border: 2px solid var(--blanco); }
+
+        /* Hero Section */
+        .hero { padding: 100px 5% 60px; text-align: center; background: linear-gradient(180deg, var(--azul-oscuro) 0%, var(--gris-fondo) 100%); }
+        .hero h1 { font-size: 2.5rem; margin-bottom: 20px; color: var(--blanco); }
+        .hero h1 span { color: var(--acento); }
+        .hero p { font-size: 1.1rem; max-width: 700px; margin: 0 auto 30px; opacity: 0.9; }
+
+        /* Grid de Servicios */
+        .services { padding: 50px 5%; display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 20px; }
+        .card { background: #0d253a; padding: 30px; border-radius: 15px; border-bottom: 4px solid var(--acento); transition: transform 0.3s; }
+        .card:hover { transform: translateY(-10px); }
+        .card h3 { margin-bottom: 15px; color: var(--acento); }
+
+        /* Contenedor de la Promo con Efecto 3D */
+        .promo-container {
+            perspective: 1000px;
+            padding: 80px 5%;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+
+        .promo-card {
+            background: white;
+            color: var(--azul-oscuro);
+            width: 100%;
+            max-width: 450px;
+            padding: 50px 40px;
+            border-radius: 30px;
+            text-align: center;
+            box-shadow: 0 20px 50px rgba(0,0,0,0.5);
+            transform-style: preserve-3d;
+            transition: transform 0.1s ease-out;
+        }
+
+        .promo-card h2 { font-size: 2rem; margin-bottom: 10px; transform: translateZ(30px); }
+        .promo-card p { transform: translateZ(20px); }
+        
+        .price { 
+            font-size: 3.2rem; 
+            font-weight: 800; 
+            color: #e63946; 
+            margin: 25px 0; 
+            transform: translateZ(60px); /* El precio sobresale más */
+            display: block;
+        }
+
+        .promo-features { 
+            list-style: none; 
+            margin-bottom: 30px; 
+            font-weight: 700; 
+            font-size: 1.2rem;
+            transform: translateZ(40px);
+        }
+
+        /* Botones */
+        .btn-cta { 
+            display: inline-block; 
+            background: var(--acento); 
+            color: var(--azul-oscuro); 
+            padding: 15px 40px; 
+            border-radius: 50px; 
+            font-weight: 700; 
+            text-decoration: none; 
+            font-size: 1.1rem; 
+            transition: 0.3s; 
+            border: none;
+            cursor: pointer;
+        }
+        .btn-cta:hover { transform: scale(1.05); background: var(--blanco); }
+
+        .btn-promo-black {
+            background: var(--azul-oscuro);
+            color: white;
+            transform: translateZ(50px);
+        }
+
+        /* WhatsApp Flotante */
+        .whatsapp-btn { position: fixed; bottom: 20px; right: 20px; background: #25d366; color: white; width: 60px; height: 60px; border-radius: 50%; display: flex; align-items: center; justify-content: center; text-decoration: none; font-size: 30px; box-shadow: 0 5px 15px rgba(0,0,0,0.3); z-index: 1001; }
+
+        /* Media Queries para Celulares */
+        @media (max-width: 768px) {
+            .hero h1 { font-size: 2rem; }
+            .price { font-size: 2.5rem; }
+            .promo-card { padding: 40px 25px; }
+            /* Desactivamos el Tilt en móviles para mejor UX */
+            .promo-card { transform: none !important; }
+        }
+    </style>
+</head>
+<body>
+
+    <header id="main-header">
+        <div class="logo">
+            <img src="logo en png.png" alt="Creative Marketing Logo">
+            CREATIVE MARKETING
+        </div>
+        <a href="#contacto" class="btn-cta" style="padding: 10px 20px; font-size: 0.9rem;">Contactar</a>
+    </header>
+
+    <section class="hero">
+        <h1>Escalá tu Casino con <span>Tráfico de Alta Conversión</span></h1>
+        <p>Expertos en Meta Ads vía API y Landings Pages diseñadas para maximizar tu ROI. Tu infraestructura técnica 24/7 empieza acá.</p>
+        <a href="https://wa.me/3513820755" class="btn-cta">¡Empezar Ahora!</a>
+    </section>
+
+    <section class="services">
+        <div class="card">
+            <h3>Meta Ads + API</h3>
+            <p>Tracking quirúrgico mediante API de Conversiones para optimizar el algoritmo y evitar bloqueos innecesarios.</p>
+        </div>
+        <div class="card">
+            <h3>Landings Pro</h3>
+            <p>Diseño enfocado 100% en conversión. Embudos optimizados para el nicho iGaming.</p>
+        </div>
+        <div class="card">
+            <h3>Soporte 24/7</h3>
+            <p>Equipo técnico real disponible a toda hora. Si tu campaña se frena, nosotros la levantamos.</p>
+        </div>
+    </section>
+
+    <section class="promo-container" id="contacto">
+        <div class="promo-card" id="tilt-card">
+            <h2>🔥 ¡PROMO LANZAMIENTO! 🔥</h2>
+            <p>Combo exclusivo para nuevos clientes:</p>
+            <span class="price">$155.000 ARS</span>
+            <div class="promo-features">
+                50 Mensajes + API Balloon
+            </div>
+            <a href="https://wa.me/3513820755?text=Hola!%20Quiero%20la%20promo%20de%20155k" class="btn-cta btn-promo-black">Quiero esta Promo</a>
+        </div>
+    </section>
+
+    <footer style="text-align: center; padding: 40px; opacity: 0.6; font-size: 0.8rem;">
+        © 2024 Creative Marketing - Soluciones de Tráfico para Casino.
+    </footer>
+
+    <a href="https://wa.me/3513820755" class="whatsapp-btn" target="_blank">
+        <span style="font-family: Arial;">W</span>
+    </a>
+
+    <script>
+        // 1. Efecto de Header en Scroll
+        window.addEventListener('scroll', () => {
+            const header = document.getElementById('main-header');
+            header.style.background = window.scrollY > 50 ? 'rgba(10, 45, 77, 1)' : 'rgba(10, 45, 77, 0.9)';
+        });
+
+        // 2. Efecto Tilt 3D para la Promo (Solo en PC)
+        const card = document.getElementById('tilt-card');
+        const container = document.querySelector('.promo-container');
+
+        if (window.innerWidth > 768) {
+            container.addEventListener('mousemove', (e) => {
+                let xAxis = (window.innerWidth / 2 - e.pageX) / 20;
+                let yAxis = (window.innerHeight / 2 - e.pageY) / 20;
+                card.style.transform = `rotateY(${xAxis}deg) rotateX(${yAxis}deg)`;
+            });
+
+            // Volver a la normalidad al salir
+            container.addEventListener('mouseleave', () => {
+                card.style.transition = "all 0.5s ease";
+                card.style.transform = `rotateY(0deg) rotateX(0deg)`;
+            });
+
+            // Quitar transición al entrar para que sea fluido
+            container.addEventListener('mouseenter', () => {
+                card.style.transition = "none";
+            });
+        }
+    </script>
+</body>
+</html>
